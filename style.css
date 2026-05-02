@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #0a0a0a;
+    border-bottom: 2px solid #00ff66;
+}
+
+.logo {
+    color: #00ff66;
+    font-weight: bold;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #00ff66;
+}
+
+/* DROPDOWN */
+.dropdown {
+    position: relative;
+    margin-left: 15px;
+}
+
+.dropbtn {
+    background: none;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #111;
+    min-width: 160px;
+    border: 1px solid #00ff66;
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: white;
+    padding: 10px;
+    display: block;
+    text-decoration: none;
+}
+
+.dropdown-content a:hover {
+    background-color: #00ff66;
+    color: black;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* TITRES */
+h1 {
+    text-align: center;
+    margin-top: 70px;
+    color: #00ff66;
+}
+
+/* BOX */
+.box {
+    width: 60%;
+    margin: 40px auto;
+    padding: 20px;
+    background: rgba(0,255,102,0.05);
+    border: 1px solid #00ff66;
+    border-radius: 10px;
+}
